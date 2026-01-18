@@ -157,6 +157,3 @@ Log levels:
 - openpyxl >= 3.1.0 (for Excel support)
 - xlrd >= 2.0.1 (for older Excel format support)
 
-## License
-
-This project is provided as-is for the specified use case.
