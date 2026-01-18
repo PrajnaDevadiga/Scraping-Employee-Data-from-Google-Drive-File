@@ -1,0 +1,204 @@
+2026-01-16 18:13:22,675 - INFO - Starting employee data scraping process
+2026-01-16 18:13:22,675 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:13:25,292 - WARNING - File type uncertain, defaulting to CSV
+2026-01-16 18:13:25,432 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 18:13:25,449 - INFO - Successfully parsed file. Found 1000 rows and 9 columns
+2026-01-16 18:13:25,450 - INFO - Mapped column 'User Id' to 'user_id'
+2026-01-16 18:13:25,450 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 18:13:25,450 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 18:13:25,450 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 18:13:25,451 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 18:13:25,452 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 18:13:25,452 - INFO - Mapped column 'Phone' to 'phone_number'
+2026-01-16 18:13:25,471 - INFO - Scraping completed successfully. Processed 1000 employee records
+2026-01-16 18:16:38,071 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:16:38,071 - WARNING - Download attempt 1 failed: Connection error
+2026-01-16 18:16:38,071 - INFO - Retrying in 1 seconds...
+2026-01-16 18:16:39,075 - WARNING - Download attempt 2 failed: Connection error
+2026-01-16 18:16:39,077 - ERROR - Failed to download file after 2 attempts: Connection error
+2026-01-16 18:16:39,077 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:16:39,077 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 18:16:39,089 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:16:39,089 - WARNING - Download attempt 1 failed: Connection error
+2026-01-16 18:16:39,090 - INFO - Retrying in 1 seconds...
+2026-01-16 18:16:40,093 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 18:16:40,094 - INFO - Successfully parsed file. Found 2 rows and 7 columns
+2026-01-16 18:16:40,240 - INFO - Mapped column 'User ID' to 'user_id'
+2026-01-16 18:16:40,240 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 18:16:40,240 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 18:16:40,240 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 18:16:40,240 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 18:16:40,240 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 18:16:40,240 - INFO - Mapped column 'Phone Number' to 'phone_number'
+2026-01-16 18:16:40,256 - INFO - Mapped column 'user id' to 'user_id'
+2026-01-16 18:16:40,256 - INFO - Mapped column 'FIRST NAME' to 'first_name'
+2026-01-16 18:16:40,257 - INFO - Mapped column 'last_name' to 'last_name'
+2026-01-16 18:16:40,258 - WARNING - Missing expected fields: {'job_title', 'email', 'sex', 'phone_number'}
+2026-01-16 18:16:40,261 - INFO - Starting employee data scraping process
+2026-01-16 18:16:40,262 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:16:40,263 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 18:16:40,268 - INFO - Successfully parsed file. Found 2 rows and 7 columns
+2026-01-16 18:16:40,271 - INFO - Mapped column 'User ID' to 'user_id'
+2026-01-16 18:16:40,272 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 18:16:40,272 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 18:16:40,272 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 18:16:40,272 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 18:16:40,273 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 18:16:40,273 - INFO - Mapped column 'Phone Number' to 'phone_number'
+2026-01-16 18:16:40,281 - INFO - Scraping completed successfully. Processed 2 employee records
+2026-01-16 18:16:40,286 - WARNING - Column 'first_name' has 1 missing values (33.3%)
+2026-01-16 18:16:40,286 - WARNING - Column 'last_name' has 1 missing values (33.3%)
+2026-01-16 18:16:40,287 - WARNING - Column 'email' has 1 missing values (33.3%)
+2026-01-16 18:16:40,287 - WARNING - Column 'phone_number' has 1 missing values (33.3%)
+2026-01-16 18:16:40,291 - ERROR - Unsupported file format: pdf
+2026-01-16 18:16:40,299 - INFO - Attempting to download file from: http://example.com/file.csv
+2026-01-16 18:16:40,299 - WARNING - Download attempt 1 failed: 404 Not Found
+2026-01-16 18:16:40,299 - INFO - Retrying in 1 seconds...
+2026-01-16 18:16:41,302 - WARNING - Download attempt 2 failed: 404 Not Found
+2026-01-16 18:16:41,302 - ERROR - Failed to download file after 2 attempts: 404 Not Found
+2026-01-16 18:16:41,302 - INFO - Attempting to download file from: http://example.com/file.csv
+2026-01-16 18:16:41,302 - WARNING - Download attempt 1 failed: Request timeout
+2026-01-16 18:16:41,307 - INFO - Retrying in 1 seconds...
+2026-01-16 18:16:42,309 - WARNING - Download attempt 2 failed: Request timeout
+2026-01-16 18:16:42,311 - ERROR - Failed to download file after 2 attempts: Request timeout
+2026-01-16 18:18:45,739 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:18:45,739 - WARNING - Download attempt 1 failed: Connection error
+2026-01-16 18:18:45,739 - INFO - Retrying in 1 seconds...
+2026-01-16 18:18:46,754 - WARNING - Download attempt 2 failed: Connection error
+2026-01-16 18:18:46,754 - ERROR - Failed to download file after 2 attempts: Connection error
+2026-01-16 18:18:46,754 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:18:46,754 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 18:18:46,779 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:18:46,787 - WARNING - Download attempt 1 failed: Connection error
+2026-01-16 18:18:46,789 - INFO - Retrying in 1 seconds...
+2026-01-16 18:18:47,791 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 18:18:47,791 - INFO - Successfully parsed file. Found 2 rows and 7 columns
+2026-01-16 18:18:51,351 - INFO - Successfully parsed file. Found 2 rows and 7 columns
+2026-01-16 18:18:51,351 - INFO - Mapped column 'User ID' to 'user_id'
+2026-01-16 18:18:51,351 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 18:18:51,351 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 18:18:51,351 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 18:18:51,351 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 18:18:51,351 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 18:18:51,351 - INFO - Mapped column 'Phone Number' to 'phone_number'
+2026-01-16 18:18:51,367 - INFO - Mapped column 'user id' to 'user_id'
+2026-01-16 18:18:51,369 - INFO - Mapped column 'FIRST NAME' to 'first_name'
+2026-01-16 18:18:51,371 - INFO - Mapped column 'last_name' to 'last_name'
+2026-01-16 18:18:51,373 - WARNING - Missing expected fields: {'job_title', 'phone_number', 'sex', 'email'}
+2026-01-16 18:18:51,375 - INFO - Starting employee data scraping process
+2026-01-16 18:18:51,379 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 18:18:51,381 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 18:18:51,384 - INFO - Successfully parsed file. Found 2 rows and 7 columns
+2026-01-16 18:18:51,385 - INFO - Mapped column 'User ID' to 'user_id'
+2026-01-16 18:18:51,385 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 18:18:51,385 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 18:18:51,389 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 18:18:51,389 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 18:18:51,389 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 18:18:51,390 - INFO - Mapped column 'Phone Number' to 'phone_number'
+2026-01-16 18:18:51,394 - INFO - Scraping completed successfully. Processed 2 employee records
+2026-01-16 18:18:51,403 - WARNING - Column 'first_name' has 1 missing values (33.3%)
+2026-01-16 18:18:51,403 - WARNING - Column 'last_name' has 1 missing values (33.3%)
+2026-01-16 18:18:51,408 - WARNING - Column 'email' has 1 missing values (33.3%)
+2026-01-16 18:18:51,408 - WARNING - Column 'phone_number' has 1 missing values (33.3%)
+2026-01-16 18:18:51,412 - ERROR - Unsupported file format: pdf
+2026-01-16 18:18:51,423 - INFO - Attempting to download file from: http://example.com/file.csv
+2026-01-16 18:18:51,423 - WARNING - Download attempt 1 failed: 404 Not Found
+2026-01-16 18:18:51,423 - INFO - Retrying in 1 seconds...
+2026-01-16 18:18:52,426 - WARNING - Download attempt 2 failed: 404 Not Found
+2026-01-16 18:18:52,426 - ERROR - Failed to download file after 2 attempts: 404 Not Found
+2026-01-16 18:18:52,426 - INFO - Attempting to download file from: http://example.com/file.csv
+2026-01-16 18:18:52,426 - WARNING - Download attempt 1 failed: Request timeout
+2026-01-16 18:18:52,438 - INFO - Retrying in 1 seconds...
+2026-01-16 18:18:53,439 - WARNING - Download attempt 2 failed: Request timeout
+2026-01-16 18:18:53,439 - ERROR - Failed to download file after 2 attempts: Request timeout
+2026-01-16 20:34:35,506 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 20:34:35,506 - WARNING - Download attempt 1 failed: Connection error
+2026-01-16 20:34:35,506 - INFO - Retrying in 1 seconds...
+2026-01-16 20:34:36,512 - WARNING - Download attempt 2 failed: Connection error
+2026-01-16 20:34:36,512 - ERROR - Failed to download file after 2 attempts: Connection error
+2026-01-16 20:34:36,512 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 20:34:36,512 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 20:34:36,512 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 20:34:36,524 - WARNING - Download attempt 1 failed: Connection error
+2026-01-16 20:34:36,525 - INFO - Retrying in 1 seconds...
+2026-01-16 20:34:37,526 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 20:34:37,558 - INFO - Successfully parsed file. Found 2 rows and 7 columns
+2026-01-16 20:34:38,313 - INFO - Successfully parsed file. Found 2 rows and 7 columns
+2026-01-16 20:34:38,313 - INFO - Mapped column 'User ID' to 'user_id'
+2026-01-16 20:34:38,313 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 20:34:38,313 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 20:34:38,313 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 20:34:38,313 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 20:34:38,313 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 20:34:38,313 - INFO - Mapped column 'Phone Number' to 'phone_number'
+2026-01-16 20:34:38,313 - INFO - Mapped column 'user id' to 'user_id'
+2026-01-16 20:34:38,313 - INFO - Mapped column 'FIRST NAME' to 'first_name'
+2026-01-16 20:34:38,328 - INFO - Mapped column 'last_name' to 'last_name'
+2026-01-16 20:34:38,330 - WARNING - Missing expected fields: {'email', 'job_title', 'sex', 'phone_number'}
+2026-01-16 20:34:38,332 - INFO - Starting employee data scraping process
+2026-01-16 20:34:38,333 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 20:34:38,333 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 20:34:38,335 - INFO - Successfully parsed file. Found 2 rows and 7 columns
+2026-01-16 20:34:38,335 - INFO - Mapped column 'User ID' to 'user_id'
+2026-01-16 20:34:38,336 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 20:34:38,336 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 20:34:38,337 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 20:34:38,337 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 20:34:38,337 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 20:34:38,337 - INFO - Mapped column 'Phone Number' to 'phone_number'
+2026-01-16 20:34:38,352 - INFO - Scraping completed successfully. Processed 2 employee records
+2026-01-16 20:34:38,357 - WARNING - Column 'first_name' has 1 missing values (33.3%)
+2026-01-16 20:34:38,357 - WARNING - Column 'last_name' has 1 missing values (33.3%)
+2026-01-16 20:34:38,357 - WARNING - Column 'email' has 1 missing values (33.3%)
+2026-01-16 20:34:38,357 - WARNING - Column 'phone_number' has 1 missing values (33.3%)
+2026-01-16 20:34:38,361 - ERROR - Unsupported file format: pdf
+2026-01-16 20:34:38,372 - INFO - Attempting to download file from: http://example.com/file.csv
+2026-01-16 20:34:38,372 - WARNING - Download attempt 1 failed: 404 Not Found
+2026-01-16 20:34:38,372 - INFO - Retrying in 1 seconds...
+2026-01-16 20:34:39,374 - WARNING - Download attempt 2 failed: 404 Not Found
+2026-01-16 20:34:39,374 - ERROR - Failed to download file after 2 attempts: 404 Not Found
+2026-01-16 20:34:39,379 - INFO - Attempting to download file from: http://example.com/file.csv
+2026-01-16 20:34:39,379 - WARNING - Download attempt 1 failed: Request timeout
+2026-01-16 20:34:39,379 - INFO - Retrying in 1 seconds...
+2026-01-16 20:34:40,387 - WARNING - Download attempt 2 failed: Request timeout
+2026-01-16 20:34:40,387 - ERROR - Failed to download file after 2 attempts: Request timeout
+2026-01-16 21:16:24,372 - INFO - Starting employee data scraping process
+2026-01-16 21:16:24,377 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 21:16:30,528 - WARNING - File type uncertain, defaulting to CSV
+2026-01-16 21:16:30,692 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 21:16:30,702 - INFO - Successfully parsed file. Found 1000 rows and 9 columns
+2026-01-16 21:16:30,702 - INFO - Mapped column 'User Id' to 'user_id'
+2026-01-16 21:16:30,702 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 21:16:30,702 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 21:16:30,702 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 21:16:30,702 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 21:16:30,702 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 21:16:30,702 - INFO - Mapped column 'Phone' to 'phone_number'
+2026-01-16 21:16:30,721 - INFO - Scraping completed successfully. Processed 1000 employee records
+2026-01-16 21:17:16,601 - INFO - Starting employee data scraping process
+2026-01-16 21:17:16,601 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 21:17:24,858 - WARNING - File type uncertain, defaulting to CSV
+2026-01-16 21:17:25,596 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 21:17:25,612 - INFO - Successfully parsed file. Found 1000 rows and 9 columns
+2026-01-16 21:17:25,612 - INFO - Mapped column 'User Id' to 'user_id'
+2026-01-16 21:17:25,612 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 21:17:25,612 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 21:17:25,612 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 21:17:25,612 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 21:17:25,612 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 21:17:25,612 - INFO - Mapped column 'Phone' to 'phone_number'
+2026-01-16 21:17:25,629 - INFO - Scraping completed successfully. Processed 1000 employee records
+2026-01-16 21:24:01,359 - INFO - Starting employee data scraping process
+2026-01-16 21:24:01,359 - INFO - Attempting to download file from: https://drive.google.com/uc?id=1AWPf-pJodJKeHsARQK_RHiNsE8fjPCVK&export=download
+2026-01-16 21:24:06,343 - WARNING - File type uncertain, defaulting to CSV
+2026-01-16 21:24:06,960 - INFO - Successfully downloaded file (type: csv)
+2026-01-16 21:24:06,969 - INFO - Successfully parsed file. Found 1000 rows and 9 columns
+2026-01-16 21:24:06,969 - INFO - Mapped column 'User Id' to 'user_id'
+2026-01-16 21:24:06,969 - INFO - Mapped column 'First Name' to 'first_name'
+2026-01-16 21:24:06,969 - INFO - Mapped column 'Last Name' to 'last_name'
+2026-01-16 21:24:06,969 - INFO - Mapped column 'Sex' to 'sex'
+2026-01-16 21:24:06,969 - INFO - Mapped column 'Email' to 'email'
+2026-01-16 21:24:06,969 - INFO - Mapped column 'Job Title' to 'job_title'
+2026-01-16 21:24:06,969 - INFO - Mapped column 'Phone' to 'phone_number'
+2026-01-16 21:24:06,976 - INFO - Scraping completed successfully. Processed 1000 employee records
